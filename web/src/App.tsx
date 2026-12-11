@@ -24,9 +24,9 @@ type Lang = 'en'
 
 const COPY = {
   en: {
-    title: 'About Sen',
+    title: 'About Jay',
     paragraphs: [
-      "I'm Sen — a creative technologist living where code meets art. I spend my days around coding, creativity, playful interaction & design, and CG work. I love studying and combining skills across different fields — to create, and to explore more possibilities.",
+      "I'm Jay — A developer and researcher with a solid background in designing cross-platform mobile applications using react native, as well as experience with Javascript, Typescript, Swift, and UI design. Extensive background in banking, healthcare, lifestyle, social media, utilities, and productivity software enables him to develop software solutions that cater to a diverse clientele.",
     ],
   },
 }
@@ -152,12 +152,12 @@ export default function App() {
         <span className="hero-mark bl">+</span>
         <span className="hero-mark br">+</span>
         <div className="hero-meta hm-tl">
-          <span className="hm-name">Sen Zheng</span>
-          <span>Creative Technologist</span>
+          <span className="hm-name">Jay Thummar</span>
+          <span>Software Engineer</span>
         </div>
         <div className="hero-meta hm-tr">Portfolio — 2026</div>
         <div className="hero-meta hm-bl">Code · Art · Play</div>
-        <div className="hero-meta hm-right">Based in Shenzhen</div>
+        <div className="hero-meta hm-right">Based in Gujarat</div>
       </motion.div>
 
       {/* Full-screen film grain overlay using multiply blending. */}

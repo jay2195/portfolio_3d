@@ -5,13 +5,13 @@ that builds the scene (the React Three Fiber setup, components, scroll-driven
 camera, post-processing, etc.). That code is under the MIT License (see `LICENSE`).
 
 The repository is also a real personal portfolio. The **personal content and
-assets** below are © 2026 Sen Zheng (SEN), all rights reserved. They are **not**
+assets** below are © 2026 Jay Thummar (JAY), all rights reserved. They are **not**
 licensed under MIT and may not be reused, redistributed, or repurposed without
 permission — please replace them with your own if you fork this project.
 
 ## Not covered by MIT (personal content — do not reuse)
 
-- **Name & likeness** — "Sen" / "SEN" / "Sen Zheng", the 3D character
+- **Name & likeness** — "Jay" / "JAY" / "Jay Thummar", the 3D character
   model depicting the author `web/public/models/me.glb`, and its Blender source
   `blender/sen.blend`.
 - **Résumé data** — education, employers, clients, roles, and follower counts in

@@ -219,5 +219,5 @@ React 18 · TypeScript · @react-three/fiber · @react-three/drei · @react-thre
 ## License & Copyright
 
 - **Code:** [MIT](LICENSE).
-- **Personal content and assets:** © Sen Zheng (SEN), all rights reserved, **not covered by MIT** — see [`NOTICE`](NOTICE). After forking, replace the name, model, résumé, works, and logos with your own.
+- **Personal content and assets:** © Jay Thummar (JAY), all rights reserved, **not covered by MIT** — see [`NOTICE`](NOTICE). After forking, replace the name, model, résumé, works, and logos with your own.
 - **Third-party assets** (fonts / HDR): check their original licenses before redistributing.
